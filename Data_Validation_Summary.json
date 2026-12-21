@@ -1,0 +1,15 @@
+{
+  "transaction_lines": 50000,
+  "orders": 32863,
+  "customers": 7408,
+  "units_sold": 117343,
+  "gross_sales": "269152302.85",
+  "net_revenue": "246088762.06",
+  "cost": "181334467.43",
+  "gross_profit": "64754294.63",
+  "margin_pct": "26.31",
+  "top_product": "Laptop",
+  "top_category": "Electronics",
+  "top_month": "2025-10",
+  "top_state": "Tamil Nadu"
+}
